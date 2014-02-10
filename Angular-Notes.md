@@ -3,7 +3,7 @@ https://github.com/angular/angular.js/wiki/Understanding-Scopes
 ## DI, $provide
 https://github.com/angular/angular.js/wiki/Understanding-Dependency-Injection
 ## $injector
-To get 'the' injector, i.e. $injector:
+To get 'the' injector, i.e. `$injector`:
 ```
 var $injector = angular.element('html').injector();
 ```
@@ -13,7 +13,7 @@ Note if not using jQuery, you will need to use the DOM element instead:
 var elem = document.getElementsByTagName('html')
 var $injector = angular.element(elem).injector();
 ```
-Or if you are using Chrome, $0 is the element you selected interactively:
+Or if you are using Chrome, `$0` is the element you selected interactively:
 ```
 var $injector = angular.element($0).injector();
 ```
@@ -27,7 +27,7 @@ and invoke things like:
 $injector.invoke(function ($rootScope) { console.log($rootScope.foo); });
 $injector.invoke(["$rootScope", function ($rootScope) { console.log($rootScope.foo); }]);
 ```
-$templateCache is just a special cache, one can use $cacheFactor for one's own caching purposes.
+`$templateCache` is just a special cache, one can use `$cacheFactor` for one's own caching purposes.
 ```
 $injector.get("$cacheFactor").get("templates") === $injector.get("$templateCache")
 ```
