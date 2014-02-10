@@ -1,3 +1,8 @@
+## scope
+https://github.com/angular/angular.js/wiki/Understanding-Scopes
+## DI, $provide
+https://github.com/angular/angular.js/wiki/Understanding-Dependency-Injection
+## $injector
 To get 'the' injector, i.e. $injector:
 ```
 var $injector = angular.element('html').injector();
