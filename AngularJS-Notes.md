@@ -20,8 +20,8 @@ Some tips (see [doc](http://code.angularjs.org/1.2.0/docs/api/angular.element) f
 * use `angular.element($0).isolateScope()` to get the isolated scope.
 
 conceptually think:
-* '**@**' let you access the state of parent scope, http://jsfiddle.net/anglee/CSRb4/
-* '**&**' let you to invoke the behavior of parent scope, http://jsfiddle.net/anglee/BUMD2/
+* '**@**' let you access the state of parent scope that evaluates to a string, http://jsfiddle.net/anglee/CSRb4/
+* '**&**' let you to invoke the behavior of parent scope by causing some expression to run, http://jsfiddle.net/anglee/BUMD2/
 * '**=**' let you for 2 way binding, http://jsfiddle.net/anglee/URAXk/
 * '*transclusion*' is like digging a hole in the child and say inside this hole, use the parent scope.
 
