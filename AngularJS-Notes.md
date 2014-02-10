@@ -1,5 +1,6 @@
 ## scope
-[Understanding-Scopes](https://github.com/angular/angular.js/wiki/Understanding-Scopes)
+Good read: [Understanding-Scopes](https://github.com/angular/angular.js/wiki/Understanding-Scopes)
+
 There are 4 types of scopes:
 
 1. normal prototypal scope inheritance -- _ng-include_, _ng-switch_, _ng-controller_, directive with `scope:true`. 
@@ -25,7 +26,7 @@ conceptually think:
 * '*transclusion*' is like digging a hole in the child and say inside this hole, use the parent scope.
 
 ## DI, $provide
-[Understanding-Dependency-Injection](https://github.com/angular/angular.js/wiki/Understanding-Dependency-Injection)
+Good read: [Understanding-Dependency-Injection](https://github.com/angular/angular.js/wiki/Understanding-Dependency-Injection)
 
 `value`, `service`, `factory`, `provider` are all equivalent, just shorthands in different levels. And they are all **singletons**.
 http://jsfiddle.net/anglee/Ct2WJ/
