@@ -43,7 +43,9 @@ Basically:
 * parent post-link
 
 the default link function is 'post' link.
+
 http://plnkr.co/edit/qrDMJBlnwdNlfBqEEXL2?p=preview
+
 http://jsfiddle.net/mrajcok/xfh3F/
 
 ## $injector
