@@ -80,3 +80,7 @@ $injector.get("$cacheFactor").get("templates") === $injector.get("$templateCache
 
 ## angular.bootstrap example
 https://gist.github.com/anglee/8650781
+
+## misc
+templateUrl can be a function
+https://docs.angularjs.org/guide/directive
