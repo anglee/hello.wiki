@@ -64,8 +64,26 @@ When `box-sizing` is set to `border-box` will make padding and border no longer 
 
 position [example](http://learnlayout.com/position-example.html)
 
+## float
+Float is for wrapping text around images
+```
+img {
+  float: right;
+  margin: 0 0 1em 1em;
+}
+```
+
+* use `clear` to clear the elements that follows the floating element. clear left/right/both
+
+When the image (floating) is taller than the container div, it will [overflow outside of its container](http://learnlayout.com/clearfix.html). To fix it (called the clearfix hack) add
+```
+.clearfix {
+  overflow: auto;
+}
+```
+more about clearfix: http://stackoverflow.com/questions/211383/which-method-of-clearfix-is-best
+
 ---
 Other notes
 * Padding on the **in** side of the border
 * margin on the **out** side of the border
-
