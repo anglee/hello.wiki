@@ -83,6 +83,8 @@ When the image (floating) is taller than the container div, it will [overflow ou
 ```
 more about clearfix: http://stackoverflow.com/questions/211383/which-method-of-clearfix-is-best
 
+float layout [example](http://learnlayout.com/float-layout.html)
+
 ---
 Other notes
 * Padding on the **in** side of the border
