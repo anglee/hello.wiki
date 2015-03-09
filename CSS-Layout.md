@@ -85,6 +85,25 @@ more about clearfix: http://stackoverflow.com/questions/211383/which-method-of-c
 
 float layout [example](http://learnlayout.com/float-layout.html)
 
+
+## media query
+example
+```
+@media screen and (min-width:600px) {
+  nav {
+    float: left;
+    width: 25%;
+  }
+  section {
+    margin-left: 25%;
+  }
+}
+@media screen and (max-width:599px) {
+  nav li {
+    display: inline;
+  }
+}
+```
 ---
 Other notes
 * Padding on the **in** side of the border
