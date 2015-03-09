@@ -1,14 +1,16 @@
-## Source
-My notes of reading http://learnlayout.com/
+# What is this?
+My notes of reading http://learnlayout.com/ and related articles on http://css-tricks.com
 
 ## The `display` property
 - different element types have different default display value
 - The most common is `block` or `inline`
 
 ### block
+- vertically-based
 - e.g. `div`, `p`
 
 ### inline
+- horizontally-based
 - e.g. `span`
 
 ### none
@@ -104,7 +106,42 @@ example
   }
 }
 ```
----
-Other notes
+## inline-block
+`inline-block` is like `inline` but has a width and height.
+- A use case of `inline-block` is replacing `float` elements so the followed element that used to need `clear` no longer needs it. ([example](http://learnlayout.com/inline-block.html))
+- `inline-block` elements are affected by the `vertical-align` property, which you probably want to set to `top`
+- need to set the width of each column
+- There will be a gap between the columns if there is any whitespace between them in the HTML
+
+An [example](http://learnlayout.com/inline-block-layout.html) of using `inline-block` for layout.
+
+- There is a newer [Grid layout](https://css-tricks.com/snippets/css/complete-guide-grid/) aiming at fixing issue with `float` and `inline-block`.
+
+## multi-column text
+For example,
+```
+.three-column {
+  padding: 1em;
+  -moz-column-count: 3;
+  -moz-column-gap: 1em;
+  -webkit-column-count: 3;
+  -webkit-column-gap: 1em;
+  column-count: 3;
+  column-gap: 1em;
+}
+```
+
+## flexbox
+- The spec of it has changed a log recently, so it's implemented differently in different browsers.
+- [examples](http://learnlayout.com/flexbox.html)
+- [Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) layout is most appropriate to the components of an application, and small-scale layouts, while the [Grid](https://css-tricks.com/snippets/css/complete-guide-grid/) layout is intended for larger scale layouts.
+- `flex` is the shorthand for `flex-grow`, `flex-shrink` and `flex-basis` combined. The second and third parameters (flex-shrink and flex-basis) are optional. Default is `0 1 auto`. **It is recommended that you use this shorthand property**
+
+# Other notes
 * Padding on the **in** side of the border
 * margin on the **out** side of the border
+
+# Reference
+http://learnlayout.com/
+https://css-tricks.com/snippets/css/a-guide-to-flexbox/
+http://bocoup.com/weblog/dive-into-flexbox/
