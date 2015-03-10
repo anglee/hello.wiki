@@ -1,0 +1,306 @@
+# What is this?
+The keyboard shortcut cheatsheet. Note, many of these are my customized settings that may not apply to you.
+
+# Webstorm
+|Key|Action|
+|---|---|
+|⌘B|go to declaration|
+|⌥⌘F7|go back to usage|
+|⌥⌫ (also ⌥ fn ⌫)|delete a word|
+|⌘⌫| delete a line|
+|⌘→| move cursor to end of line|
+|⌘⇧⌫| last edit location|
+|⌘⌥V| create a variable|
+|⌥↩| show possible actions (useful for example to create a new js file, in index.html, script:src, app.js, then do this to create app.js)|
+|⌘⇧E| recent edited files|
+|⌃⇥| switcher|
+|⌥↑| select the word at cursor (hit ↑ multiple times to select more)|
+|⌃Space| autocomplete can be hit multiple times to show different things  for complete (this is helpful when autocomplete script:src filenames)|
+|⌥/| autocomplete by word searching|
+|⌃T| refactor|
+|⌘J| live templates|
+|⌘⇧O| navigate to file|
+|⌘⌥O| navigate to symbol|
+|⌘↑| go to navigation bar|
+|⌘Y| preview definition|
+| | |
+|⌘⇧A| run action|
+|⇧⎋| close a panel|
+| | |
+|⌥⌘L| Format code|
+|⌘G|  search next|
+|⌘L| go to line|
+|⌘;| init AceJump plugin|
+|⌘⌥[| move cursor to open/end brace/bracket|
+| | |
+|⌘⌥W, V| split vertically|
+|⌘⌥W, S| split horizontally|
+|⌘⌥W, R| change split orientation|
+|⌘⌥W, C| unsplit|
+|⌘⌥W, Q| unsplit all|
+|⌘⌥W, ⇧V| move right|
+|⌘⌥W, L| go to next splitter|
+|⌘⌥W, H| go to prev splitter|
+|⌘⌥W, ⇧L| move to opposite group|
+|⌘⌥W, ⇧|H move to opposite group|
+|⌘⇧→| resize pane (increase width)|
+|⌘⇧←| resize pane (decrease width)|
+
+- `⌘9` go to the changes panel, and the `⌘D` to open diff viewer, and `F7` for next diff
+- `⌘⇧A`, then 'Edit HTML fragment', Edit embedded html strings in javascript code
+- when auto complete, hit tab (instead of enter) to replace the current word instead of just insert the new word
+- from command line, open a dir by `wstorm .` (for this to work, you need http://shellrunner.com/open-files-from-the-command-line-in-phpstorm/)
+- postfix completion: type “aaa”.log and then tab, will generate console.log(“aaa”)
+
+### multiple cursors:
+|Key|Action|
+|---|---|
+|Alt + click| clone mouse cursor|
+|⌃⌘G| Select All Occurrences|
+|⌃G| Select Next Occurrence|
+
+# iTerm
+|Key|Action|
+|---|---|
+|⌘;| autocomplete|
+|⌘⇧[| prev tab|
+|⌘⇧]| next tab|
+|⌘D| split pane left-right|
+|⌘⇧D| split pane top-bottom|
+|⌘]| next pane|
+|⌘[| prev pane|
+|⌘F| open search box|
+|⌘G| find next|
+|⌘⌥B step back in time (instant replay)|
+|⌘⌥F| step forward in time|
+|⌘⇧H| History|
+|⌥ Click| move cursor position to where clicked|
+|⌘/ (twice)| highlight where cursor is|
+- to change tab title: ⌘I type in Name textbox, then hit ESC
+
+## CLI
+| | |
+|---|---|
+|!!| last command|
+|$_ or !$| last argument of previous command|
+|!423| run command 423 (as listed in history)|
+|⌃f| move forward|
+|⌃b| move forward|
+|⌃w| delete a word backward|
+|⌃y| paste what got deleted by ⌃u ⌃k|
+|⌃a| move cursor to the beginning|
+|⌃e| move cursor to the end|
+|⌃d| delete a char|
+|Esc (and release) + b| back one word|
+|Esc (and release) + f| forward one word|
+|Esc (and release) + d| delete a word forward|
+|⌃w| cut from cursor to previous whitespace|
+|⌃k| delete to end|
+|⌃u| delete to begin|
+|⌃-| undo|
+
+http://www.gnu.org/software/bash/manual/bashref.html
+
+# Mac OSX
+|Key|Action|
+|---|---|
+|⌘⌥8| Zoom at cursor|
+|⌘⇧L| show LaunchPad|
+|⌘⇧D| show dock|
+|⌘⇧D| show Notification Center|
+|⌃↑| Mission Control|
+|⌃↓| Application windows|
+|⌃2| Go to desktop 2|
+|⌃1| Go to desktop 1|
+
+# Chrome
+|Key|Action|
+|---|---|
+|⌘⇧C| directly enter inspect element (and toggle inspecting on/off)|
+|⌘⇧T| reopen recent closed tab|
+|⌘⇧M| switch user|
+
+### Chrome console (not keyboard shortcut)
+- $_ last evaluated result
+- console.group
+
+# LaunchBar
+|Key|Action|
+|---|---|
+|⌘Space + ⌘B| recent items|
+|⌘Space + ⌘K(or ⌥⌘\)| clipboard history|
+|⌘Space + ⌘L| open location|
+| | |
+|⌘Space + .| open www location|
+|⌘Space + ⌘=| calculator|
+|⌘Space + ⌘T| open terminal|
+|⌘Space + ⌘⌥T| run terminal command|
+|⌘Space + ⌘⇧T| run terminal command|
+
+- Search in a particular website, activate launch bar find the site item, press space, e.g., `⌘Space` + WIKI then ‘space’
+- In any search box, `⇧Space` paste the most recent query string (maybe from different search)
+- Select a file or directory and `⌘C` will copy the path to the clipboard
+- when navigating files hold `⌥` (then right) to show hidden files
+- `⇥` on an item let you select how to open it
+- Type `SHOWIP` to show ip address
+- Press `⌘→` to see a folder’s contents sorted by modification date.
+- Press `⌥⌘Y` to run Quick Look full screen.
+
+http://www.obdev.at/resources/launchbar/help/Actions.html
+
+# Finder
+|Key|Action|
+|---|---|
+|⌘⇧G| go to path|
+|⌥⌘1| clean up by name (temporarily)|
+|⌃⌘1| arrange by name (permanently)|
+|⌥⌘2| clean up by kind (temporarily)|
+|⌃⌘2| arrange by kind (permanently)|
+
+http://support.apple.com/kb/ht1343
+
+# git
+- `git ls`
+- `git ls --all`
+- `git ls —graph`
+
+# The Hit List
+|Key|Action|
+|---|---|
+|@| add the context to a tag (contexts are just tags that starts with @)|
+|/| add a tag to a task|
+|⇥| to start editing a task|
+|⌘’| edit note of task|
+|T| set to start today|
+|1~9| set priority|
+|space| mark complete|
+|X| cancel|
+|⌫| delete|
+|W,A,S,D| move tasks (⌥W to top, ⌥S to bottom)|
+|⌘2| focus|
+|`| hide completed tasks|
+|⌘⇧H| toggle hide completed tasks|
+|⌘⇧I| task Info|
+|B| begin timing a task|
+|G| goto|
+|R| filter|
+|-| start date -1|
+|=| start date +1|
+|[| due date -1|
+|]| due date +1|
+|⌃⌘→| expand|
+|⌃⌘←| collapse|
+|⌃⌘ ↑| collapse all|
+|⌃⌘ ↓| expand all|
+
+- you can past text from clipboard, each line becomes a new task
+- drag-n-drop task to list/tab
+- create new tab by double clicking the empty area
+
+# vim
+|Key|Action|
+|---|---|
+|cw| change a word|
+|^| first non-whitespace|
+|.| repeat last action|
+|``| return to original position|
+|‘ '| return to original position, move cursor to beginning of line|
+|ZZ| = :wq|
+|:sh| create a shell (Ctrl + D to exit)|
+|C| = c$|
+|S| = cc replace the whole line|
+|b| move backward one word|
+|10G| move to line 10|
+|~| toggle upper and lower case|
+|Ctrl + R| redo|
+|J| join lines (10J join 10 lines)|
+|+| begin of next line|
+|-| begin of previous line|
+|e| end of word, E end of word (ignore punctuation)|
+|^F| scroll forward 1 page|
+|^B| scroll backward 1 page|
+|^D| scroll down 0.5 page|
+|^U| scroll up 0.5 page|
+|^E| scroll down 1 line|
+|^Y| scroll up 1 line|
+|H| home, move cursor to the top of screen|
+|M| middle, move cursor to the middle of screen|
+|L| last, move cursor to the last line of screen|
+|z↩| move current line to the top|
+|z.| move current line to the center|
+|z-| move current line to the bottom|
+|`10 |`| move to the 10th column of a line|
+|(| beginning of the sentence|
+|)| beginning of next sentence|
+|{| beginning of the paragraph|
+|}| beginning of next paragraph|
+|[[| beginning of the current section|
+|]]| beginning of the next section|
+|Ctrl + G| show total line count and current line|
+|n| repeat last search (N in opposite direction)|
+|:%s/old/new/g| replace globally (add c for confirm)|
+|^Wq ^W^Q| quit current window|
+|^Wc| close current window|
+|^Wo only| close all other windows|
+|ddkP| move line up|
+|ddp| move line down|
+|:m +5| move up 5 lines|
+|yyp| duplicate line|
+
+# VirtualBox
+- `right ⌘` + `F`, enter Fullscreen
+- hit the `right ⌘` (and release it, don’t hold), then you can use the Mac short cuts (e.g. ⌃1 Go to desktop 1)
+
+# Dictionary
+|Key|Action|
+|---|---|
+|⌘1 ~ 5| switch between dictionaries|
+|⌘ { }| go back and forth in searching history|
+
+# Outlook
+|Key|Action|
+|---|---|
+|⌘T| mark as Read|
+|⌘⇧T| mark as Unread|
+
+----
+### grep
+```
+grep 'word' filename
+grep 'word' file1 file2 file3
+grep 'string1 string2' filename
+```
+
+### find
+```
+find . -name -type f foo\*bar
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+     
