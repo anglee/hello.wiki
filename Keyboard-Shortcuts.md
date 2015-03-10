@@ -173,6 +173,7 @@ http://www.obdev.at/resources/launchbar/help/Actions.html
 |⌃-| undo|
 
 http://www.gnu.org/software/bash/manual/bashref.html
+
 `| pbcopy` to pipe to clipboard
 
 # Mac OSX
