@@ -59,6 +59,55 @@ The keyboard shortcut cheatsheet. Note, many of these are my customized settings
 |⌃⌘G| Select All Occurrences|
 |⌃G| Select Next Occurrence|
 
+# vim
+|Key|Action|
+|---|---|
+|cw| change a word|
+|^| first non-whitespace|
+|.| repeat last action|
+|\` \`  (2 backticks)| return to original position|
+|' '  (2 single quotes)| return to original position, move cursor to beginning of line|
+|ZZ| = :wq|
+|:sh| create a shell (Ctrl + D to exit)|
+|C| = c$|
+|S| = cc replace the whole line|
+|b| move backward one word|
+|10G| move to line 10|
+|~| toggle upper and lower case|
+|Ctrl + R| redo|
+|J| join lines (10J join 10 lines)|
+|+| begin of next line|
+|-| begin of previous line|
+|e| end of word, E end of word (ignore punctuation)|
+|^F| scroll forward 1 page|
+|^B| scroll backward 1 page|
+|^D| scroll down 0.5 page|
+|^U| scroll up 0.5 page|
+|^E| scroll down 1 line|
+|^Y| scroll up 1 line|
+|H| home, move cursor to the top of screen|
+|M| middle, move cursor to the middle of screen|
+|L| last, move cursor to the last line of screen|
+|z↩| move current line to the top|
+|z.| move current line to the center|
+|z-| move current line to the bottom|
+|`10 |`| move to the 10th column of a line|
+|(| beginning of the sentence|
+|)| beginning of next sentence|
+|{| beginning of the paragraph|
+|}| beginning of next paragraph|
+|[[| beginning of the current section|
+|]]| beginning of the next section|
+|Ctrl + G| show total line count and current line|
+|n| repeat last search (N in opposite direction)|
+|:%s/old/new/g| replace globally (add c for confirm)|
+|^Wq ^W^Q| quit current window|
+|^Wc| close current window|
+|^Wo only| close all other windows|
+|ddkP| move line up|
+|ddp| move line down|
+|:m +5| move up 5 lines|
+|yyp| duplicate line|
 # iTerm
 |Key|Action|
 |---|---|
@@ -197,55 +246,6 @@ http://support.apple.com/kb/ht1343
 - drag-n-drop task to list/tab
 - create new tab by double clicking the empty area
 
-# vim
-|Key|Action|
-|---|---|
-|cw| change a word|
-|^| first non-whitespace|
-|.| repeat last action|
-|``| return to original position|
-|‘ '| return to original position, move cursor to beginning of line|
-|ZZ| = :wq|
-|:sh| create a shell (Ctrl + D to exit)|
-|C| = c$|
-|S| = cc replace the whole line|
-|b| move backward one word|
-|10G| move to line 10|
-|~| toggle upper and lower case|
-|Ctrl + R| redo|
-|J| join lines (10J join 10 lines)|
-|+| begin of next line|
-|-| begin of previous line|
-|e| end of word, E end of word (ignore punctuation)|
-|^F| scroll forward 1 page|
-|^B| scroll backward 1 page|
-|^D| scroll down 0.5 page|
-|^U| scroll up 0.5 page|
-|^E| scroll down 1 line|
-|^Y| scroll up 1 line|
-|H| home, move cursor to the top of screen|
-|M| middle, move cursor to the middle of screen|
-|L| last, move cursor to the last line of screen|
-|z↩| move current line to the top|
-|z.| move current line to the center|
-|z-| move current line to the bottom|
-|`10 |`| move to the 10th column of a line|
-|(| beginning of the sentence|
-|)| beginning of next sentence|
-|{| beginning of the paragraph|
-|}| beginning of next paragraph|
-|[[| beginning of the current section|
-|]]| beginning of the next section|
-|Ctrl + G| show total line count and current line|
-|n| repeat last search (N in opposite direction)|
-|:%s/old/new/g| replace globally (add c for confirm)|
-|^Wq ^W^Q| quit current window|
-|^Wc| close current window|
-|^Wo only| close all other windows|
-|ddkP| move line up|
-|ddp| move line down|
-|:m +5| move up 5 lines|
-|yyp| duplicate line|
 
 # VirtualBox
 - `right ⌘` + `F`, enter Fullscreen
@@ -274,33 +274,4 @@ grep 'string1 string2' filename
 ### find
 ```
 find . -name -type f foo\*bar
-```
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-     
+```   
