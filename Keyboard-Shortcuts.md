@@ -266,6 +266,7 @@ http://support.apple.com/kb/ht1343
 |⌘⇧T| mark as Unread|
 
 ----
+# Unix
 ### grep
 ```
 grep 'word' filename
@@ -277,3 +278,32 @@ grep 'string1 string2' filename
 ```
 find . -name -type f foo\*bar
 ```   
+
+### dig
+```
+dig ang.dev
+dig -x 72.51.34.34 # reverse
+```
+other useful tools: `nslookup`, `host`, 
+```
+netstat -l
+```
+
+### create a symlink
+```
+$ ln -s {/path/to/file-name} {link-name}
+$ ln -s /shared/sales/data/file.txt sales.data.txt
+$ vi sales.data.txt
+$ ls -l sales.data.txt
+```
+
+### df (disk free)
+```
+df -h .
+```
+
+### du (disk usage)
+```
+du -skh *
+```
+[man](http://unixhelp.ed.ac.uk/CGI/man-cgi?du), [examples](http://www.computerhope.com/unix/udu.htm), [wikipedia](http://en.wikipedia.org/wiki/Du_(Unix))
