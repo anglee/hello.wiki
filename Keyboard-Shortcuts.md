@@ -302,8 +302,7 @@ $ ls -l sales.data.txt
 df -h .
 ```
 
-### du (disk usage)
+### du (disk usage) [man](http://unixhelp.ed.ac.uk/CGI/man-cgi?du), [examples](http://www.computerhope.com/unix/udu.htm), [wikipedia](http://en.wikipedia.org/wiki/Du_(Unix))
 ```
 du -skh *
 ```
-[man](http://unixhelp.ed.ac.uk/CGI/man-cgi?du), [examples](http://www.computerhope.com/unix/udu.htm), [wikipedia](http://en.wikipedia.org/wiki/Du_(Unix))
