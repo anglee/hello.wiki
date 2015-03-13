@@ -272,12 +272,17 @@ http://support.apple.com/kb/ht1343
 grep 'word' filename
 grep 'word' file1 file2 file3
 grep 'string1 string2' filename
+
+#Search for a string inside all files in the current directory
+grep -RnsI --color=auto <pattern> *
 ```
 
 ### find
 ```
 find . -name -type f foo\*bar
+find . -name "*.txt" -print | less
 ```   
+When using less, use <space> and `w` to move up/down
 
 ### dig
 ```
@@ -287,6 +292,14 @@ dig -x 72.51.34.34 # reverse
 other useful tools: `nslookup`, `host`, 
 ```
 netstat -l
+```
+List programs with open ports and connections
+```
+lsof -i
+```
+Get public IP address
+```
+curl ifconfig.me
 ```
 
 ### create a symlink
@@ -306,3 +319,56 @@ df -h .
 ```
 du -skh *
 ```
+
+### Misc
+Run a command immune to hangups
+```
+nohup command & 
+```
+
+Escape any command aliases
+```
+$ alias ls="ls -a"
+$ \ls
+```
+Execute a command without saving it in the history
+```
+$ <space>command 
+```
+Create a directory and change into it
+```
+$ mkdir dir && cd $_
+```
+Jump to a directory. Execute a command. Jump back to current directory
+```
+$ (cd /tmp && ls)
+```
+Show PATH in a human-readable way
+```
+$ echo $PATH | tr ':' '\n'
+$ tr ':' '\n' <<< $PATH 
+```
+Quickly rename a file
+```
+$ mv filename.{old,new}
+$ mv filename.{png,jpg} 
+```
+Run a command from the history
+```
+$ history
+ ...
+ 1225  ls -l
+ 1226  git status
+ 1227  history
+$ !-3
+$ !1225
+```
+Displays a calendar
+``` 
+cal 1 1980 
+```
+http://arturoherrero.com/2013/11/29/command-line-one-liners/
+
+## Directory stack
+pushd/popd [wikipedia](http://en.wikipedia.org/wiki/Pushd_and_popd)
+
