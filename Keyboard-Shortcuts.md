@@ -213,7 +213,11 @@ http://support.apple.com/kb/ht1343
 # git
 - `git ls`
 - `git ls --all`
-- `git ls —graph`
+- `git ls --graph`
+Drop last committed change
+- `git reset --hard HEAD~` (NOTE!!! will change working dir)
+- `git reset --soft HEAD~` (will not change working dir)
+
 
 # The Hit List
 |Key|Action|
