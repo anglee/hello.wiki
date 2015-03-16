@@ -197,6 +197,7 @@ http://www.gnu.org/software/bash/manual/bashref.html
 
 ### Chrome console (not keyboard shortcut)
 - $_ last evaluated result
+- console.group 
 
 # Finder
 |Key|Action|
@@ -210,8 +211,7 @@ http://www.gnu.org/software/bash/manual/bashref.html
 http://support.apple.com/kb/ht1343
 
 # Backblaze
-hold Option key and click 
-- console.group Restore Options to force a rescan.
+hold Option key and click Restore Options to force a rescan.
 
 # git
 - `git ls`
