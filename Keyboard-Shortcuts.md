@@ -214,9 +214,10 @@ http://support.apple.com/kb/ht1343
 hold Option key and click Restore Options to force a rescan.
 
 # git
+my [.gitconfig](https://gist.github.com/anglee/5d4a14d208e297f2997d)
 - `git ls`
-- `git ls --all`
-- `git ls --graph`
+- `git ls --all` # git lol
+- `git ls --graph` # git lg
 
 Drop last committed change
 - `git reset --hard HEAD~` (NOTE!!! will change working dir)
