@@ -222,6 +222,14 @@ Drop last committed change
 - `git reset --hard HEAD~` (NOTE!!! will change working dir)
 - `git reset --soft HEAD~` (will not change working dir)
 
+Show commit in details and diff
+- `git show <commit-id>` #if commit-id is not provided, show HEAD
+
+```
+$ git log -p -2
+```
+- `-p` show details including diff
+- `-2` limit to last 2
 
 # The Hit List
 |Key|Action|
@@ -379,4 +387,3 @@ http://arturoherrero.com/2013/11/29/command-line-one-liners/
 
 ## Directory stack
 pushd/popd [wikipedia](http://en.wikipedia.org/wiki/Pushd_and_popd)
-
