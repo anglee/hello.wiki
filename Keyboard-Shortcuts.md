@@ -318,6 +318,12 @@ Get public IP address
 ```
 curl ifconfig.me
 ```
+### curl
+```
+curl http://echo.httpkit.com #GET
+curl curl http://echo.httpkit.com -d "foo=bar" #POST
+curl http://echo.httpkit.com -o save_to_file.txt
+curl -L google.com # auto redirect
 
 ### create a symlink
 ```
