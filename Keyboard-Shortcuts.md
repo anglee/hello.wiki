@@ -232,6 +232,8 @@ $ git log -p -2
 - `-p` show details including diff
 - `-2` limit to last 2
 
+The first time pushing a local branch to remote, add `-u` to set the upstream
+
 # The Hit List
 |Key|Action|
 |---|---|
