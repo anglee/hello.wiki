@@ -33,6 +33,10 @@ The keyboard shortcut cheatsheet. Note, many of these are my customized settings
 |⌘;| init AceJump plugin|
 |⌘⌥[| move cursor to open/end brace/bracket|
 | | |
+|⌃=| increase font size (zoom in) |
+|⌃-| decrease font size (zoom out) |
+|⌘0| reset font size (reset zoom) |
+| | |
 |⌘⌥W, V| split vertically|
 |⌘⌥W, S| split horizontally|
 |⌘⌥W, R| change split orientation|
