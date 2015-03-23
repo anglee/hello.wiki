@@ -320,6 +320,10 @@ List programs with open ports and connections
 ```
 lsof -i
 ```
+Get IP
+```
+hostname -i
+```
 Get public IP address
 ```
 curl ifconfig.me
