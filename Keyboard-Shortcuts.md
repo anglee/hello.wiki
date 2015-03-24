@@ -406,5 +406,9 @@ cal 1 1980
 ```
 http://arturoherrero.com/2013/11/29/command-line-one-liners/
 
+See logs update
+```
+tail -f foo.log
+```
 ## Directory stack
 pushd/popd [wikipedia](http://en.wikipedia.org/wiki/Pushd_and_popd)
