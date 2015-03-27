@@ -222,6 +222,10 @@ my [.gitconfig](https://gist.github.com/anglee/5d4a14d208e297f2997d)
 - `git ls`
 - `git ls --all` # git lol
 - `git ls --graph` # git lg
+- `git ls --name-status`
+- `git ls --name-only`
+- `git ls --stat`
+- `git ls --numstat`
 
 Drop last committed change
 - `git reset --hard HEAD~` (NOTE!!! will change working dir)
