@@ -191,6 +191,7 @@ http://www.gnu.org/software/bash/manual/bashref.html
 |⌃↓| Application windows|
 |⌃2| Go to desktop 2|
 |⌃1| Go to desktop 1|
+⌘ + Brightness Up is the keyboard shortcut for Detect Displays in Lion.
 
 # Chrome
 |Key|Action|
