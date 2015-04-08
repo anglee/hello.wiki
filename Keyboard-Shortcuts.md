@@ -186,7 +186,11 @@ http://www.gnu.org/software/bash/manual/bashref.html
 |⌘⌥8| Zoom at cursor|
 |⌘⇧L| show LaunchPad|
 |⌘⇧D| show dock|
-|⌘⇧D| show Notification Center|
+|⌘⇧j| show Notification Center|
+|⌘⇧3| take screenshot save file to desktop|
+|⌘⇧4| take screenshot save file to desktop|
+|⌘⌃⇧3| take screenshot to clipboard|
+|⌘⌃⇧4| take screenshot to clipboard|
 |⌃↑| Mission Control|
 |⌃↓| Application windows|
 |⌃2| Go to desktop 2|
