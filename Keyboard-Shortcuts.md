@@ -245,6 +245,21 @@ $ git log -p -2
 - `-p` show details including diff
 - `-2` limit to last 2
 
+Working with submodule
+* clone including all submodules
+    ```
+    git clone --recursive git://github.com/foo/bar.git
+    ```
+
+* For already cloned repos, or older Git versions, just use:
+
+    ```
+    git clone git://github.com/foo/bar.git
+    cd bar
+    git submodule update --init --recursive
+    ```
+
+---
 The first time pushing a local branch to remote, add `-u` to set the upstream
 
 # The Hit List
