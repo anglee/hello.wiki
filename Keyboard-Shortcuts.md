@@ -99,6 +99,7 @@ http://www.obdev.at/resources/launchbar/help/Actions.html
 |:sh| create a shell (Ctrl + D to exit)|
 |C| = c$|
 |S| = cc replace the whole line|
+|f<character>| move cursor to the character in line |
 |b| move backward one word|
 |10G| move to line 10|
 |~| toggle upper and lower case|
