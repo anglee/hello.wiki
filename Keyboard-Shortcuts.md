@@ -76,11 +76,13 @@ The keyboard shortcut cheatsheet. Note, many of these are my customized settings
 |⌘Space + ⌘⌥T| run terminal command|
 |⌘Space + ⌘⇧T| run terminal command|
 
+- Select an item, `⇥` on an item let you select how to open it
+- Select an item, `^⌘→` to show action menu
+- Select a file, `⌘F` to search within the file
 - Search in a particular website, activate launch bar find the site item, press space, e.g., `⌘Space` + WIKI then ‘space’
 - In any search box, `⇧Space` paste the most recent query string (maybe from different search)
 - Select a file or directory and `⌘C` will copy the path to the clipboard
 - when navigating files hold `⌥` (then right) to show hidden files
-- `⇥` on an item let you select how to open it
 - Type `SHOWIP` to show ip address
 - Press `⌘→` to see a folder’s contents sorted by modification date.
 - Press `⌥⌘Y` to run Quick Look full screen.
