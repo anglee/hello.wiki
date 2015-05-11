@@ -2,8 +2,10 @@
 My notes of reading http://learnlayout.com/ and related articles on http://css-tricks.com
 
 ## The `display` property
+- The display property specifies the type of *rendering box* used for an element. In addition to the many different display box types, the value none lets you turn off the display of an element; when you use none.
 - different element types have different default display value
 - The most common is `block` or `inline`
+- https://developer.mozilla.org/en-US/docs/Web/CSS/display
 
 ### block
 - vertically-based
@@ -117,6 +119,8 @@ An [example](http://learnlayout.com/inline-block-layout.html) of using `inline-b
 
 - There is a newer [Grid layout](https://css-tricks.com/snippets/css/complete-guide-grid/) aiming at fixing issue with `float` and `inline-block`.
 
+- [Use inline-block when positioning elements](http://joshnh.com/2012/02/07/why-you-should-use-inline-block-when-positioning-elements/)
+
 ## multi-column text
 For example,
 ```
@@ -137,9 +141,21 @@ For example,
 - [Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) layout is most appropriate to the components of an application, and small-scale layouts, while the [Grid](https://css-tricks.com/snippets/css/complete-guide-grid/) layout is intended for larger scale layouts.
 - `flex` is the shorthand for `flex-grow`, `flex-shrink` and `flex-basis` combined. The second and third parameters (flex-shrink and flex-basis) are optional. Default is `0 1 auto`. **It is recommended that you use this shorthand property**
 
+# vertical align (icon and text)
+```
+.my-text {
+   display: inline-block;
+   vertical-align: middle;
+   transform: translateY(.15em);
+}
+```
+http://snook.ca/archives/html_and_css/icons-and-type
+
+
 # Other notes
 * Padding on the **in** side of the border
 * margin on the **out** side of the border
+* `input[type=text]` to select text input
 
 # Reference
 http://learnlayout.com/
