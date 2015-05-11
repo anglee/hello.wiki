@@ -69,6 +69,8 @@ When `box-sizing` is set to `border-box` will make padding and border no longer 
 position [example](http://learnlayout.com/position-example.html)
 
 ## float
+The `display` property controls the flow (of the document). `float` means removing the element from the normal flow.
+
 Float is for wrapping text around images
 ```
 img {
