@@ -97,6 +97,10 @@ There are several ways to transfer the current Finder selection to LaunchBar:
 * Finder > Services > Send to LaunchBar (Command-Shift-F1)
 * Copy/Paste: Copy the file in Finder (Command-C) and paste it in LaunchBar (Command-V).
 
+https://www.obdev.at/resources/launchbar/help/DragAndDrop.html
+To drag from Launchbar to applications, hold Option or drag from the icon.
+
+
 # vim
 |Key|Action|
 |---|---|
