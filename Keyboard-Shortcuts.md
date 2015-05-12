@@ -89,6 +89,13 @@ The keyboard shortcut cheatsheet. Note, many of these are my customized settings
 
 http://www.obdev.at/resources/launchbar/help/Actions.html
 
+There are several ways to transfer the current Finder selection to LaunchBar:
+* Get Finder Selection (Command-G): Transfers the current Finder selection to LaunchBar.
+* Drop Finder Selection (Command-D): Simulates a “drag and drop” of the current Finder selection onto LaunchBar.
+* Instant Send: Select one or more items in Finder, then press and hold Command-Space.
+* Finder > Services > Send to LaunchBar (Command-Shift-F1)
+* Copy/Paste: Copy the file in Finder (Command-C) and paste it in LaunchBar (Command-V).
+
 # vim
 |Key|Action|
 |---|---|
