@@ -77,6 +77,7 @@ The keyboard shortcut cheatsheet. Note, many of these are my customized settings
 |⌘Space + ⌘⇧T| run terminal command|
 
 - Select an item, `⇥` on an item let you select how to open it
+    + and then start typing will show actions about what you can do for this, e.g. select a folder, tab, start typing 'New' for creating a new file.
 - Select an item, `^⌘→` to show action menu
 - Select a file, `⌘F` to search within the file
 - Search in a particular website, activate launch bar find the site item, press space, e.g., `⌘Space` + WIKI then ‘space’
