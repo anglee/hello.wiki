@@ -275,6 +275,9 @@ Working with submodule
     git submodule update --init --recursive
     ```
 
+show stash content
+`git stash show -p stash@{1}`
+
 ---
 The first time pushing a local branch to remote, add `-u` to set the upstream
 
