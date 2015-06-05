@@ -160,6 +160,7 @@ To drag from Launchbar to applications, hold Option or drag from the icon.
 |⌘⇧]| next tab|
 |⌘D| split pane left-right|
 |⌘⇧D| split pane top-bottom|
+|⌘⇧↩| maximize the active pane|
 |⌘]| next pane|
 |⌘[| prev pane|
 |⌘F| open search box|
