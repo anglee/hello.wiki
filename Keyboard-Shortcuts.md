@@ -194,6 +194,7 @@ To drag from Launchbar to applications, hold Option or drag from the icon.
 |⌃-| undo|
 
 http://www.gnu.org/software/bash/manual/bashref.html
+https://github.com/jlevy/the-art-of-command-line
 
 `| pbcopy` to pipe to clipboard
 
