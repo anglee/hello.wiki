@@ -171,6 +171,7 @@ To drag from Launchbar to applications, hold Option or drag from the icon.
 |⌥ Click| move cursor position to where clicked|
 |⌘/ (twice)| highlight where cursor is|
 - to change tab title: ⌘I type in Name textbox, then hit ESC
+- to select text without mouse, ⌘f to find the text and use `⇥` and `⇧⇥` to expand/shrink selection
 
 ## CLI
 | | |
@@ -195,6 +196,7 @@ To drag from Launchbar to applications, hold Option or drag from the icon.
 
 http://www.gnu.org/software/bash/manual/bashref.html
 https://github.com/jlevy/the-art-of-command-line
+http://www.catonmat.net/download/bash-vi-editing-mode-cheat-sheet.pdf
 
 `| pbcopy` to pipe to clipboard
 
