@@ -279,21 +279,31 @@ Working with submodule
     git submodule update --init --recursive
     ```
 
+## git stash
 list stash stack
+
 `git stash list`
 
+
 show stash content (files included)
+
 `git stash show stash@{1}`
 
+
 show stash content
+
 `git stash show -p stash@{1}` or `git show stash@{1}`
+
 
 git stash pop
 
 `git stash pop` == `git stash apply` + `git stash drop`
 
+
 include message when git stash
+
 `git stash save "change foo bar"`
+
 
 ```
 y - stage this hunk
