@@ -23,6 +23,8 @@ The keyboard shortcut cheatsheet. Note, many of these are my customized settings
 |⌘⌥O| navigate to symbol|
 |⌘↑| go to navigation bar|
 |⌘Y| preview definition|
+|⌘N| create new file (in Project panel) |
+|^⌥N| create new file (in a edit panel) |
 | | |
 |⌘⇧A| run action|
 |⇧⎋| close a panel|
