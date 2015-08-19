@@ -18,6 +18,7 @@ The keyboard shortcut cheatsheet. Note, many of these are my customized settings
 |⌃Space| autocomplete can be hit multiple times to show different things  for complete (this is helpful when autocomplete script:src filenames)|
 |⌥/| autocomplete by word searching|
 |⌃T| refactor|
+|⌘⌥T| surround text with... |
 |⌘J| live templates|
 |⌘⇧O| navigate to file|
 |⌘⌥O| navigate to symbol|
