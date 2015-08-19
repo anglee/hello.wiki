@@ -56,7 +56,8 @@ The keyboard shortcut cheatsheet. Note, many of these are my customized settings
 - when auto complete, hit tab (instead of enter) to replace the current word instead of just insert the new word
 - from command line, open a dir by `wstorm .` (for this to work, you need http://shellrunner.com/open-files-from-the-command-line-in-phpstorm/)
 - postfix completion: type “aaa”.log and then tab, will generate console.log(“aaa”)
-
+- `⌘⇧A` search everywhere
+ 
 ### multiple cursors:
 |Key|Action|
 |---|---|
