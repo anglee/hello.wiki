@@ -51,6 +51,7 @@ The keyboard shortcut cheatsheet. Note, many of these are my customized settings
 |⌘⇧←| resize pane (decrease width)|
 
 - `⌘9` go to the changes panel, and the `⌘D` to open diff viewer, and `F7` for next diff
+- `⌘7` go to the structure panel
 - `⌘⇧A`, then 'Edit HTML fragment', Edit embedded html strings in javascript code
 - when auto complete, hit tab (instead of enter) to replace the current word instead of just insert the new word
 - from command line, open a dir by `wstorm .` (for this to work, you need http://shellrunner.com/open-files-from-the-command-line-in-phpstorm/)
