@@ -51,8 +51,10 @@ The keyboard shortcut cheatsheet. Note, many of these are my customized settings
 |⌘⌥W, ⇧L| move to opposite group|
 |⌘⌥W, ⇧|H move to opposite group|
 |⌘⇧→| resize pane (increase width)|
-|⌘⇧←| resize pane (decrease width)|
-
+|⌥⇧↑| move current line up|
+|⌥⇧↓| move current line down|
+|⌘⇧↑| move statement line up|
+|⌘⇧↓| move statement line up|
 - `⌘9` go to the changes panel, and the `⌘D` to open diff viewer, and `F7` for next diff
 - `⌘7` go to the structure panel (`⌘F12` to see it as floating window)
 - `⌘⇧F12` close all panels except the edit panels (equivalent to double clicking on the tab)
