@@ -10,6 +10,7 @@ The keyboard shortcut cheatsheet. Note, many of these are my customized settings
 |⌘⌫| delete a line|
 |⌘→| move cursor to end of line|
 |⌘⇧⌫| last edit location|
+|⌘[ and ]| move cursor to prev/next position|
 |⌘⌥V| create a variable|
 |⌥↩| show possible actions (useful for example to create a new js file, in index.html, script:src, app.js, then do this to create app.js)|
 |⌘⇧E| recent edited files|
