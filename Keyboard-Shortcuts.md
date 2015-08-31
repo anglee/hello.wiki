@@ -291,6 +291,7 @@ Working with submodule
     cd bar
     git submodule update --init --recursive
     ```
+
 ## revert a faulty merge
 https://github.com/git/git/blob/master/Documentation/howto/revert-a-faulty-merge.txt
 
