@@ -294,6 +294,7 @@ Working with submodule
 
 ## revert a faulty merge
 https://github.com/git/git/blob/master/Documentation/howto/revert-a-faulty-merge.txt
+http://stackoverflow.com/questions/2389361/undo-a-git-merge
 
 ## git stash
 list stash stack
