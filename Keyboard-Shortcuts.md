@@ -513,10 +513,10 @@ See logs update
 ```
 tail -f foo.log
 ```
-## Directory stack
+### Directory stack
 pushd/popd [wikipedia](http://en.wikipedia.org/wiki/Pushd_and_popd)
 
-list npm packages
+### list npm packages
 ```
 npm ls [--depth=0]
 ```
