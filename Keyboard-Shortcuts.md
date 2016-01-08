@@ -521,3 +521,15 @@ list npm packages
 ```
 npm ls [--depth=0]
 ```
+
+list registries (and current registry)
+```
+slc registry
+```
+
+change registry
+```
+$ slc registry use xxxx
+or
+$ slc registry use default
+```
