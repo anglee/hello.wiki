@@ -356,6 +356,8 @@ The first time pushing a local branch to remote, add `-u` to set the upstream
 |Cmd + Y | move to someday |
 |Cmd + R | schedule |
 |Cmd + . | log as completed |
+|Cmd + Shift + Up | move item up |
+|Cmd + Shift + Down | move item down |
 |Cmd + 0 | go to inbox |
 |Cmd + 1 | go to today |
 |Cmd + 2 | go to next |
