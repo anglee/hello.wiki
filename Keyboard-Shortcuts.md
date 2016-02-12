@@ -60,6 +60,7 @@ The keyboard shortcut cheatsheet. Note, many of these are my customized settings
 |⌥⌘/| comment (selected) block |
 - `⌘9` go to the changes panel, and the `⌘D` to open diff viewer, and `F7` for next diff
 - `⌘7` go to the structure panel (`⌘F12` to see it as floating window)
+- `⌘T` go to terminal
 - `⌘⇧F12` close all panels except the edit panels (equivalent to double clicking on the tab)
 - `⌘⇧A`, then 'Edit HTML fragment', Edit embedded html strings in javascript code
 - when auto complete, hit tab (instead of enter) to replace the current word instead of just insert the new word
