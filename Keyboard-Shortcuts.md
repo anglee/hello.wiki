@@ -347,6 +347,22 @@ e - manually edit the current hunk
 ---
 The first time pushing a local branch to remote, add `-u` to set the upstream
 
+# Things
+|Key|Action|
+|---|---|
+|Cmd + N | new todo |
+|Cmd + T | move to today |
+|Cmd + Y | move to someday |
+|Cmd + R | schedule |
+|Cmd + . | log as completed |
+|Cmd + 0 | go to inbox |
+|Cmd + 1 | go to today |
+|Cmd + 2 | go to next |
+|Cmd + 3 | go to scheduled |
+|Cmd + 4 | go to someday |
+|Cmd + 5 | go to projects |
+|Cmd + 6 | go to logbook |
+
 # The Hit List
 |Key|Action|
 |---|---|
