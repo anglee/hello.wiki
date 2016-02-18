@@ -23,6 +23,7 @@ The keyboard shortcut cheatsheet. Note, many of these are my customized settings
 |⌘J| live templates|
 |⌘⇧O| navigate to file|
 |⌘⌥O| navigate to symbol|
+|^⌥O| optimize imports |
 |⌘↑| go to navigation bar|
 |⌘Y| preview definition|
 |⌘N| create new file (in Project panel) |
