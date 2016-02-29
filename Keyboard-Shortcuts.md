@@ -1,6 +1,7 @@
 ### What is this?
 The keyboard shortcut cheatsheet. Note, many of these are my customized settings that may not apply to you.
-
+--
+⌘ ⌥ ⇧ ⌫ ↩ ⇥ ↑ ↓ ← →
 # Webstorm
 |Key|Action|
 |---|---|
