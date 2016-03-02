@@ -192,6 +192,7 @@ To drag from Launchbar to applications, hold Option or drag from the icon.
 I have added the key settings to my profile:
 
 |Key|Action|What|
+|---|---|---|
 |⌘←|Send Hex Codes: 0x01| Move to the beginning of line |
 |⌘→|Send Hex Codes: 0x05| Move to the end of line |
 |⌘⌫|Send Hex Codes: 0x15| Delete current line |
@@ -200,7 +201,7 @@ I have added the key settings to my profile:
 |⌥⌫|Send Hex Codes: 0x1B 0x08| Delete a word |
 
 ## CLI
-| | |
+|command| what|
 |---|---|
 |!!| last command|
 |$_ or !$| last argument of previous command|
