@@ -190,6 +190,7 @@ To drag from Launchbar to applications, hold Option or drag from the icon.
 - to select text without mouse, ⌘f to find the text and use `⇥` and `⇧⇥` to expand/shrink selection
 
 I have added the key settings to my profile:
+
 |Key|Action|What|
 |⌘←|Send Hex Codes: 0x01| Move to the beginning of line |
 |⌘→|Send Hex Codes: 0x05| Move to the end of line |
