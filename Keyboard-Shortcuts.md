@@ -188,7 +188,7 @@ To drag from Launchbar to applications, hold Option or drag from the icon.
 |⌘/ (twice)| highlight where cursor is|
 - to change tab title: ⌘I type in Name textbox, then hit ESC
 - to select text without mouse, ⌘f to find the text and use `⇥` and `⇧⇥` to expand/shrink selection
-
+- to navigate to panes: hold ⌘⌥ and use ↑ ↓ ← →
 I have added the key settings to my profile:
 
 |Key|Action|What|
