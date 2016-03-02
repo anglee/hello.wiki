@@ -33,7 +33,8 @@ The keyboard shortcut cheatsheet. Note, many of these are my customized settings
 |⌘⌥↓| go to prev result (in Find(⌘3) panel)|
 | | |
 |⌘⇧A| run action|
-|⇧⎋| close a panel|
+|⎋(Esc)| go back from a panel|
+|⇧⎋(Esc)| close a panel(tools window)|
 | | |
 |⌥⌘L| Format code|
 |⌘G|  search next|
@@ -65,6 +66,7 @@ The keyboard shortcut cheatsheet. Note, many of these are my customized settings
 - `⌘9` go to the changes panel, and the `⌘D` to open diff viewer, and `F7` for next diff
 - `⌘7` go to the structure panel (`⌘F12` to see it as floating window)
 - `⌘T` go to terminal
+- `Esc` go to editor (from any tools window)
 - `⌘⇧F12` close all panels except the edit panels (equivalent to double clicking on the tab)
 - `⌘⇧A`, then 'Edit HTML fragment', Edit embedded html strings in javascript code
 - when auto complete, hit tab (instead of enter) to replace the current word instead of just insert the new word
