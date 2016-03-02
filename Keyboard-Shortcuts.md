@@ -27,8 +27,10 @@ The keyboard shortcut cheatsheet. Note, many of these are my customized settings
 |^⌥O| optimize imports |
 |⌘↑| go to navigation bar|
 |⌘Y| preview definition|
-|⌘N| create new file (in Project panel) |
+|⌘N| create new file (in Project(⌘1) panel) |
 |^⌥N| create new file (in a edit panel) |
+|⌘⌥↓| go to next result (in Find(⌘3) panel)|
+|⌘⌥↓| go to prev result (in Find(⌘3) panel)|
 | | |
 |⌘⇧A| run action|
 |⇧⎋| close a panel|
@@ -43,23 +45,23 @@ The keyboard shortcut cheatsheet. Note, many of these are my customized settings
 |⌃-| decrease font size (zoom out) |
 |⌘0| reset font size (reset zoom) |
 | | |
-|⌘⌥W, V| split vertically|
-|⌘⌥W, S| split horizontally|
+|⌘⌥W, S| split horizontally (top-bottom split)|
+|⌘⌥W, ⇧S| move down, doesn't duplicates the tab |
+|⌘⌥W, V| split vertically (left-right split), duplicates the tab|
+|⌘⌥W, ⇧V| move right, doesn't duplicates the tab |
 |⌘⌥W, R| change split orientation|
 |⌘⌥W, C| unsplit|
 |⌘⌥W, Q| unsplit all|
-|⌘⌥W, ⇧V| move right|
-|⌘⌥W, L| go to next splitter|
-|⌘⌥W, H| go to prev splitter|
+|⌘⌥→ or ⌘⌥W, L| go(move focus) to next splitter pane|
+|⌘⌥← or ⌘⌥W, H| go(move focus) to prev splitter pane|
 |⌘⌥W, ⇧L| move to opposite group|
-|⌘⌥W, ⇧|H move to opposite group|
-|⌘⇧→| resize pane (increase width)|
+|⌘⌥W, ⇧H| move to opposite group|
 |⌥⇧↑| move current line up|
 |⌥⇧↓| move current line down|
 |⌘⇧↑| move statement line up|
 |⌘⇧↓| move statement line up|
-|⌘/| comment line |
-|⌥⌘/| comment (selected) block |
+|⌘/| comment line, use `//` |
+|⌥⌘/| comment (selected) block, use `/* ... */`|
 - `⌘9` go to the changes panel, and the `⌘D` to open diff viewer, and `F7` for next diff
 - `⌘7` go to the structure panel (`⌘F12` to see it as floating window)
 - `⌘T` go to terminal
