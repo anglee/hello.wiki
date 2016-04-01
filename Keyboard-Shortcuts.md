@@ -74,6 +74,7 @@ The keyboard shortcut cheatsheet. Note, many of these are my customized settings
 - postfix completion: type “aaa”.log and then tab, will generate console.log(“aaa”)
 - `⌘⇧P` search everywhere
 - `^~` switch scheme (e.g. color theme)
+- select a file (in Project panel, or Version Control panel, or quick switch, file find list) and `⌘⇧↩` to open it in a popped up window.
 
  
 ### multiple cursors:
