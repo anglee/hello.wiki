@@ -44,7 +44,7 @@ The keyboard shortcut cheatsheet. Note, many of these are my customized settings
 | | |
 |⌃=| increase font size (zoom in) |
 |⌃-| decrease font size (zoom out) |
-|⌘0| reset font size (reset zoom) |
+|⌃0| reset font size (reset zoom) |
 | | |
 |⌘⌥W, S| split horizontally (top-bottom split)|
 |⌘⌥W, ⇧S| move down, doesn't duplicates the tab |
