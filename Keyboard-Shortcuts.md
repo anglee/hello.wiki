@@ -184,6 +184,8 @@ To drag from Launchbar to applications, hold Option or drag from the icon.
 |⌘⇧↩| maximize the active pane|
 |⌘]| next pane|
 |⌘[| prev pane|
+|⌘⇧E| Show timestamps|
+|⌘⇧O| Search for session, profile or arrangements|
 |⌘F| open search box|
 |⌘G| find next|
 |⌘⌥B step back in time (instant replay)|
