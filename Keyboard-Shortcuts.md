@@ -10,6 +10,8 @@ The keyboard shortcut cheatsheet. Note, many of these are my customized settings
 |⌥⌫ (also ⌥ fn ⌫)|delete a word|
 |⌘⌫| delete a line|
 |⌘→| move cursor to end of line|
+|⌘ fn →(ie. ⌘End)| move cursor to end of file|
+|⌘ fn ←(ie. ⌘Home| move cursor to top of file|
 |⌘⇧⌫| last edit location|
 |⌘[ and ]| move cursor to prev/next position|
 |⌘⌥V| create a variable|
