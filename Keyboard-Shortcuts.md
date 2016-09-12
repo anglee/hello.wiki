@@ -321,15 +321,14 @@ revert a pushed merge:
 ```
 git revert -m 1 commit_hash
 ```
+https://github.com/git/git/blob/master/Documentation/howto/revert-a-faulty-merge.txt
+http://stackoverflow.com/questions/2389361/undo-a-git-merge
 
 ## remove untracked files
 ```
 $ git clean -f -d
 ```
-
-
-https://github.com/git/git/blob/master/Documentation/howto/revert-a-faulty-merge.txt
-http://stackoverflow.com/questions/2389361/undo-a-git-merge
+http://stackoverflow.com/questions/4327708/git-reset-hard-head-leaves-untracked-files-behind
 
 ## git stash
 list stash stack
