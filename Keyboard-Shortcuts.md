@@ -16,7 +16,8 @@ The keyboard shortcut cheatsheet. Note, many of these are my customized settings
 |⌘[ and ]| move cursor to prev/next position|
 |⌘⌥V| create a variable|
 |⌥↩| show possible actions (useful for example to create a new js file, in index.html, script:src, app.js, then do this to create app.js)|
-|⌘⇧E| recent edited files|
+|⌘ E| recent files|
+|⌘⇧E| Window|
 |⌃⇥| switcher|
 |⌥↑| select the word at cursor (hit ↑ multiple times to select more)|
 |⌃Space| autocomplete can be hit multiple times to show different things  for complete (this is helpful when autocomplete script:src filenames)|
@@ -24,6 +25,7 @@ The keyboard shortcut cheatsheet. Note, many of these are my customized settings
 |⌃T| refactor|
 |⌘⌥T| surround text with... |
 |⌘J| live templates|
+|⌘⌥J| surround text with live templates|
 |⌘⇧O| navigate to file|
 |⌘⌥O| navigate to symbol|
 |^⌥O| optimize imports |
