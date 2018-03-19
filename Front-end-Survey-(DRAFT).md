@@ -108,7 +108,7 @@ How do you collect usage/performance metrics? (Select all apply)
     * If Yes, what tools do you use
 
 
-Company
+## Company
 
 I am happy with my Front-end dev tooling
 * 1(Disagree),2,3(Neutral),4,5(Agree)
@@ -129,7 +129,7 @@ What do you want to see improved
 * Workshops
 * Others
 
-This Meetup
+## Meetup
 
 What do you want to take out from these meet up sessions?
 * Learn new things together
