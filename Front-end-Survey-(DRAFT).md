@@ -1,3 +1,5 @@
+## You
+
 How much time do you spend working on front-end development? (percentage of total develop time)?
 1. 100%
 2. 80%-100%
@@ -5,6 +7,7 @@ How much time do you spend working on front-end development? (percentage of tota
 4. 40%-60%
 5. 20%-40%
 6. 0%-20%
+
 
 Out of all time spend on front-end development, how much time do you spend on projects with active new feature development (v.s. maintaining legacy/existing code)?
 1. 100%
@@ -14,6 +17,7 @@ Out of all time spend on front-end development, how much time do you spend on pr
 5. 20%-40%
 6. 0%-20%
 
+
 Out of all time spend on front-end development, where do you spend most of the time?
 1. Implementing business logic ?%
 2. Manually testing app ?%
@@ -22,12 +26,14 @@ Out of all time spend on front-end development, where do you spend most of the t
 5. Visual Design ?%
 6. Other ?%
 
+
 How many other frontend engineers do you work with on the same projects(git project) currently?
 1. 1
 2. 2
 3. 3
 4. 4
 5. 5+
+
 
 Who do you interface directly with? (Select all apply)
 * Frontend engineers on your team
@@ -41,7 +47,7 @@ Who do you interface directly with? (Select all apply)
 * QA Engineer
 * Security Department
 
-Projects
+## Projects
 
 What are some of the keywords you would use to describe the projects you work on (Select all apply)
 * Desktop
@@ -93,22 +99,22 @@ What kind of Testing/Reviewing do you do (Select all apply)
 * Engineer Manual Test
 * QA Engineer Manual Test
 * UX Review
-* Product(PM) Review
+* PM (Product) Review
 * Prod Monitoring (e.g. Catchpoint)
 * Performance regression testing
 
 How do you collect usage/performance metrics? (Select all apply)
 * Yes / No
-* If Yes, what tools do you use
+    * If Yes, what tools do you use
 
 
 Company
 
 I am happy with my Front-end dev tooling
-* Disagree, Neutral, Agree, 1,2,3,4,5
+* 1(Disagree),2,3(Neutral),4,5(Agree)
 
 Doing Frontend development in Two Sigma is more pleasant than other places I work in the past?
-* Disagree, Neutral, Agree, 1,2,3,4,5
+* 1(Disagree),2,3(Neutral),4,5(Agree)
 * I didn't work on frontend in other places.
 
 What do you want to see improved
@@ -148,9 +154,9 @@ How would you like to participate (Select all apply)
 * Consultation
 
 This survey is too damn long!
-* Disagree, Neutral, Agree, 1,2,3,4,5
+* 1(Disagree),2,3(Neutral),4,5(Agree)
 
-Tech
+## Tech
 
 For each of these tech terms, please tell us:
 1. I've never heard of it
