@@ -84,6 +84,7 @@ The keyboard shortcut cheatsheet. Note, many of these are my customized settings
 ### multiple cursors:
 |Key|Action|
 |---|---|
+|Alt + Alt(again, and hold)| clone mouse cursor|
 |Alt + click| clone mouse cursor|
 |⌃⌘G| Select All Occurrences|
 |⌃G| Select Next Occurrence|
