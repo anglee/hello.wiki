@@ -1,1 +1,1 @@
-![abc def](https://imgur.com/DRJAURZ)
+![abc def](<blockquote class="imgur-embed-pub" lang="en" data-id="DRJAURZ"><a href="//imgur.com/DRJAURZ">Catch the bubbles...</a></blockquote>)
